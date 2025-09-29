@@ -1,0 +1,37 @@
+{
+    "sentiment_distribution": {
+        "Positive": 0.47952520686282285,
+        "Neutral": 0.3603510719856187,
+        "Negative": 0.1601237211515584
+    },
+    "average_rating": 4.264682103178969,
+    "top_categories": {
+        "GAME": 5299,
+        "FAMILY": 3632,
+        "TOOLS": 2222,
+        "HEALTH_AND_FITNESS": 1901,
+        "FINANCE": 1674
+    },
+    "top_apps_by_reviews": [
+        {
+            "App": "GollerCepte Live Score",
+            "Reviews": "9992"
+        },
+        {
+            "App": "Ad Block REMOVER - NEED ROOT",
+            "Reviews": "999"
+        },
+        {
+            "App": "SnipSnap Coupon App",
+            "Reviews": "9975"
+        },
+        {
+            "App": "DreamTrips",
+            "Reviews": "9971"
+        },
+        {
+            "App": "DreamTrips",
+            "Reviews": "9971"
+        }
+    ]
+}

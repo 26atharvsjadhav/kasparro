@@ -1,0 +1,6 @@
+pandas
+numpy
+requests
+click
+google-generativeai
+textblob
